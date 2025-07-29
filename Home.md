@@ -44,7 +44,6 @@ Un enfoque centrado en los procesos de la rehabilitación del hombro, comprendie
 
 [-Ejercicios terapéuticos y progresivos](https://github.com/alejacardenas3666/Rehabilitaci-n-hombro/wiki/-Ejercicios-terap%C3%A9uticos-y-progresivos)
 
-[-Motor de control](https://github.com/alejacardenas3666/Rehabilitaci-n-hombro/wiki/-Control-motor)
 
 ## **6. Prevención y autocuidado**
 
