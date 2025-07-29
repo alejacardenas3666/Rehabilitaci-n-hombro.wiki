@@ -50,6 +50,4 @@ Un enfoque centrado en los procesos de la rehabilitación del hombro, comprendie
 
 [-Guías para evitar caídas y mantener la funcionalidad](https://github.com/alejacardenas3666/Rehabilitaci-n-hombro/wiki/-Gu%C3%ADas-para-evitar-reca%C3%ADdas-y-mantener-la-funcionalidad)
 
-## **7. Referencias**
 
-[-Bibliografía](https://github.com/alejacardenas3666/Rehabilitaci-n-hombro/wiki/-Bibliograf%C3%ADa)
