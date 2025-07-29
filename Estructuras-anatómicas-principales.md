@@ -40,13 +40,9 @@
 
 ## **Referencia**
 
-1. Wikipedia. Hombro. Wikipedia [Internet]; última actualización reciente 2025.
+1. Wikipedia. Hombro. Wikipedia [Internet]; última actualización reciente 2025. Disponible en: https://es.wikipedia.org/wiki/Hombro
 
-2. Wikipedia. Articulación subdeltoidea / espacio subacromial. Wikipedia [Internet]; 2025.
-
-3. Wikipedia. Articulación acromioclavicular. Wikipedia [Internet]; 2025.
-
-4. FisioOnline. Articulación escapulotorácica: definición y músculos implicados. Fisioterapia‑Online [Internet]; consultado 2025.
+4. FisioOnline. Articulación escapulotorácica: definición y músculos implicados. Fisioterapia‑Online [Internet]; consultado 2025. Disponible en: https://www.fisioterapia-online.com/glosario/articulacion-escapulotoracica. 
 
 
 
