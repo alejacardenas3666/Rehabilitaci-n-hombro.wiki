@@ -795,7 +795,6 @@ Avanzada | Estabilización dinámica y   coordinación funcional | Isotónicos, 
 
 ## **Referencias**
 
-1. Somoano ÁO. Los trastornos músculo esqueléticos: plan de entrenamiento para restaurar la lesión del hombro doloroso. 2023;6(65):26 42.
-
+1. Trastornos musculoesqueléticos [Internet]. Quien.int. [consultado el 29 de julio de 2025]. Disponible en: https://www.who.int/es/news-room/fact-sheets/detail/musculoskeletal-conditions. 
 
 
