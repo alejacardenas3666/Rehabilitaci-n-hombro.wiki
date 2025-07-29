@@ -43,9 +43,9 @@ El hombro no es una sola articulación, sino un complejo articular el cual esta 
 
 ## **Referencias**
 
-1. Abrutsky MA. Repaso biomecánico del complejo articular del hombro. Blog Physical Equipo. 2013;11 marzo.
+1. Abrutsky MA. Repaso biomecánico del complejo articular del hombro. Blog Physical Equipo. 2013;11 marzo. Disponible en: https://www.physio-pedia.com/Biomechanics_of_the_Shoulder. 
 
-2. Elsevier Colombia. Inestabilidad de hombro: revisión de opciones de manejo. Rev Colomb Ortop Traumatol. 2016;32(4):220‑27.
+2. Elsevier Colombia. Inestabilidad de hombro: revisión de opciones de manejo. Rev Colomb Ortop Traumatol. 2016;32(4):220‑27. Disponible en: https://www.sciencedirect.com/science/article/abs/pii/S2211033X24497363#:~:text=La%20inestabilidad%20del%20hombro%20es,a%20una%20laxitud%20glenohumeral%20excesiva.
 
 
  
