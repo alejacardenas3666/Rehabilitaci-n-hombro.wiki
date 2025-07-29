@@ -13,6 +13,7 @@ Un enfoque centrado en los procesos de la rehabilitación del hombro, comprendie
 
 [-Introducción a la rehabilitación del hombro](https://github.com/alejacardenas3666/Rehabilitaci-n-hombro/wiki/-Introducci%C3%B3n-a-la-rehabilitaci%C3%B3n-del-hombro)
 
+
 [-Funciones y movilidad del complejo articular.](https://github.com/alejacardenas3666/Rehabilitaci-n-hombro/wiki/-Funciones-y-movilidad-del-complejo-articular)
 
 [-Rol del fisioterapeuta en lesiones de hombro](https://github.com/alejacardenas3666/Rehabilitaci-n-hombro/wiki/-Rol-del-fisioterapeuta-en-lesiones-de-hombro)
