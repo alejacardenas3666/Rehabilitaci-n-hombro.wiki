@@ -49,8 +49,6 @@ El fisioterapeuta orienta sobre ergonomía, hábitos posturales, principios de b
 
 ## **Referencia**
 
-1. UHCM. Unidad Hombro y Codo de Madrid. Valoración y tratamiento fisioterapéutico individualizado. UHCM [Internet]; 2025.
+1. Valera JG. Diez ejercicios para rehabilitar una tendinitis en el hombro. Marca [Internet]. 13 de agosto de 2023 [consultado el 29 de julio de 2025]; Disponible en: https://cuidateplus.marca.com/ejercicio-fisico/2023/08/14/diez-ejercicios-rehabilitar-tendinitis-hombro-112207.html
 
-2. The Fisioprogram. Lesiones de hombro: tratamientos y ejercicios rehabilitadores. TheFisioprogram.com [Internet]; 2024.
-
-3. Wikipedia. Masaje transverso profundo en fisioterapia. Wikipedia [Internet]; 2024.
+2. Wikipedia. Masaje transverso profundo en fisioterapia. Wikipedia [Internet]; 2024. Disponible en: https://es.wikipedia.org/wiki/Masaje_transverso_profundo#:~:text=Se%20usa%20habitualmente%20en%20patolog%C3%ADa,al%20deportista%20(masaje%20deportivo).
